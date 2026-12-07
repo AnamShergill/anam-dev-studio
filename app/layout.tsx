@@ -11,25 +11,56 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  title: "Anam Zeeshan Shergill | Frontend & AI Web Developer",
-  description: "Modern developer portfolio showcasing web development projects, skills in React, Next.js, TypeScript, and AI-powered applications. Started coding in 2023.",
-  keywords: ["web developer", "frontend developer", "React", "Next.js", "TypeScript", "AI", "portfolio", "Anam Shergill"],
-  authors: [{ name: "Anam Zeeshan Shergill" }],
+  title: "Anam Shergill | Web Developer & AI Solutions",
+  description: "Building modern websites, responsive web experiences, and AI-powered solutions. Explore my portfolio, projects, and development services.",
+  keywords: ["web developer", "AI solutions", "React", "Next.js", "TypeScript", "AI", "portfolio", "Anam Shergill", "full-stack developer", "web development services"],
+  authors: [{ name: "Anam Shergill" }],
+  creator: "Anam Shergill",
+  metadataBase: new URL("https://anam-dev-studio.vercel.app"),
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Anam Zeeshan Shergill | Frontend & AI Web Developer",
-    description: "Building modern, fast and SEO-focused web experiences",
-    type: "website",
+    title: "Anam Shergill | Web Developer & AI Solutions",
+    description: "Building modern websites, responsive web experiences, and AI-powered solutions. Explore my portfolio, projects, and development services.",
+    url: "https://anam-dev-studio.vercel.app",
+    siteName: "Anam Dev Studio",
     locale: "en_US",
-    siteName: "Anam Shergill Portfolio",
+    type: "website",
+    images: [
+      {
+        url: "/projects/logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Anam Dev Studio - Web Developer & AI Solutions",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Anam Zeeshan Shergill | Frontend & AI Web Developer",
-    description: "Building modern, fast and SEO-focused web experiences",
+    title: "Anam Shergill | Web Developer & AI Solutions",
+    description: "Building modern websites, responsive web experiences, and AI-powered solutions. Explore my portfolio, projects, and development services.",
+    creator: "@AnamShergill",
+    images: ["/projects/logo.png"],
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  icons: {
+    icon: [
+      { url: "/icon.png", type: "image/png" },
+    ],
+    apple: [
+      { url: "/apple-icon.png", type: "image/png" },
+    ],
   },
 }
 
