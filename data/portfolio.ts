@@ -208,22 +208,7 @@ export const projects: Project[] = [
       "Scalable architecture"
     ]
   },
-  {
-    id: 9,
-    title: "Modern Charity Website",
-    description: "A charity-focused responsive website designed with modern Bootstrap layouts, accessibility-focused sections, and clean UI components optimized for multiple devices.",
-    image: "/projects/charity.png",
-    tags: ["Bootstrap", "CSS", "JavaScript"],
-    category: "Frontend",
-    liveUrl: "https://charity-website-bootstrap.vercel.app/",
-    githubUrl: "https://github.com/AnamShergill/modern-charity",
-    highlights: [
-      "Bootstrap framework",
-      "Donation sections",
-      "Accessibility focused",
-      "Responsive grid layout"
-    ]
-  },
+
   {
     id: 10,
     title: "Password Strength Checker",

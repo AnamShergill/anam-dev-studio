@@ -15,7 +15,7 @@ const categories = ["Featured", "All", "Business", "AI Application", "AI Infrast
 export default function Projects() {
   const ref = useRef(null)
   const isInView = useInView(ref, { once: true, margin: "-100px" })
-  const [activeCategory, setActiveCategory] = useState("Featured")
+  const [activeCategory, setActiveCategory] = useState("All")
 
   const filteredProjects = activeCategory === "Featured"
     ? projects.filter(project => project.featured)
